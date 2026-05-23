@@ -1,0 +1,6 @@
+{
+  "name": "NILO DASH",
+  "description": "منصة SaaS متعددة المستأجرين لإدارة الكيانات ومواقع المطاعم والشركات والمؤسسات بفاعلية واحترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
